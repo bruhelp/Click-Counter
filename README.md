@@ -11,7 +11,7 @@ npm start
 
 Откройте http://localhost:3000
 
-## API Endpoints
+## API
 
 - `GET /api/counter` - получить текущее значение
 - `GET /api/history?limit=5` - получить историю
