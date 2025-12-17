@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Click Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Счётчик Кликов</h1>
+    
+    <div class="counter-display">
+      <span id="counter">0</span>
+    </div>
+    
+    <div class="buttons">
+      <button id="incrementBtn" class="btn btn-primary">Кликнуть!</button>
+      <button id="resetBtn" class="btn btn-danger">Сбросить</button>
+    </div>
+    
+    <div class="set-value">
+      <input type="number" id="setValue" placeholder="Установить значение">
+      <button id="setBtn" class="btn btn-secondary">Установить</button>
+    </div>
+    
+    <div class="history">
+      <h2>История</h2>
+      <div id="historyList"></div>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
